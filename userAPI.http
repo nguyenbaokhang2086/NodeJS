@@ -1,0 +1,29 @@
+//Tạo mới user
+POST http://localhost:3001/api/users
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "email": "nguyenbaokhang891@gmail.com",
+  "age": 20
+}
+
+###
+
+GET http://localhost:3001/api/users
+
+###
+GET http://localhost:3001/api/users/69b16066894e45138f20f210
+
+###
+PUT http://localhost:3001/api/users/69b16066894e45138f20f210
+Content-Type: application/json
+
+{
+  "name": "Nguyen Bao Khang",
+  "email": "nguyenbaokhang891@gmail.com",
+  "age": 20
+}
+
+###
+DELETE http://localhost:3001/api/users/69b16027894e45138f20f20c
