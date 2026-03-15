@@ -12,8 +12,7 @@ dotenv.config();
 const app = express();
 
 const allowedOrigins = [
-  "https://react-js-connect-node-js-begin.vercel.app/",
-  "https://admin.app.com",
+  "https://react-js-connect-node-js-begin.vercel.app",
   "http://localhost:3000",
 ];
 
